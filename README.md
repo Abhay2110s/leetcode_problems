@@ -206,6 +206,7 @@
 | [1360-number-of-days-between-two-dates](https://github.com/Abhay2110s/leetcode_problems/tree/master/1360-number-of-days-between-two-dates) |
 | [1406-stone-game-iii](https://github.com/Abhay2110s/leetcode_problems/tree/master/1406-stone-game-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Abhay2110s/leetcode_problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2409-count-days-spent-together](https://github.com/Abhay2110s/leetcode_problems/tree/master/2409-count-days-spent-together) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Abhay2110s/leetcode_problems/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Abhay2110s/leetcode_problems/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Abhay2110s/leetcode_problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -332,6 +333,7 @@
 | [1859-sorting-the-sentence](https://github.com/Abhay2110s/leetcode_problems/tree/master/1859-sorting-the-sentence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Abhay2110s/leetcode_problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2409-count-days-spent-together](https://github.com/Abhay2110s/leetcode_problems/tree/master/2409-count-days-spent-together) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Abhay2110s/leetcode_problems/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Abhay2110s/leetcode_problems/tree/master/3090-maximum-length-substring-with-two-occurrences) |

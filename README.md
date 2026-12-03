@@ -48,6 +48,7 @@
 | [0523-continuous-subarray-sum](https://github.com/Abhay2110s/leetcode_problems/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Abhay2110s/leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
+| [0575-distribute-candies](https://github.com/Abhay2110s/leetcode_problems/tree/master/0575-distribute-candies) |
 | [0641-design-circular-deque](https://github.com/Abhay2110s/leetcode_problems/tree/master/0641-design-circular-deque) |
 | [0643-maximum-average-subarray-i](https://github.com/Abhay2110s/leetcode_problems/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/Abhay2110s/leetcode_problems/tree/master/0713-subarray-product-less-than-k) |
@@ -131,6 +132,7 @@
 | [0523-continuous-subarray-sum](https://github.com/Abhay2110s/leetcode_problems/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Abhay2110s/leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
+| [0575-distribute-candies](https://github.com/Abhay2110s/leetcode_problems/tree/master/0575-distribute-candies) |
 | [0791-custom-sort-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/0791-custom-sort-string) |
 | [0859-buddy-strings](https://github.com/Abhay2110s/leetcode_problems/tree/master/0859-buddy-strings) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Abhay2110s/leetcode_problems/tree/master/0863-all-nodes-distance-k-in-binary-tree) |

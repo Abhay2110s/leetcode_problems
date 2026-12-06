@@ -208,6 +208,7 @@
 | [1360-number-of-days-between-two-dates](https://github.com/Abhay2110s/leetcode_problems/tree/master/1360-number-of-days-between-two-dates) |
 | [1406-stone-game-iii](https://github.com/Abhay2110s/leetcode_problems/tree/master/1406-stone-game-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Abhay2110s/leetcode_problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1927-sum-game](https://github.com/Abhay2110s/leetcode_problems/tree/master/1927-sum-game) |
 | [2409-count-days-spent-together](https://github.com/Abhay2110s/leetcode_problems/tree/master/2409-count-days-spent-together) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Abhay2110s/leetcode_problems/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Abhay2110s/leetcode_problems/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -333,6 +334,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1816-truncate-sentence](https://github.com/Abhay2110s/leetcode_problems/tree/master/1816-truncate-sentence) |
 | [1859-sorting-the-sentence](https://github.com/Abhay2110s/leetcode_problems/tree/master/1859-sorting-the-sentence) |
+| [1927-sum-game](https://github.com/Abhay2110s/leetcode_problems/tree/master/1927-sum-game) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Abhay2110s/leetcode_problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/Abhay2110s/leetcode_problems/tree/master/2409-count-days-spent-together) |
@@ -373,6 +375,7 @@
 |  |
 | ------- |
 | [1406-stone-game-iii](https://github.com/Abhay2110s/leetcode_problems/tree/master/1406-stone-game-iii) |
+| [1927-sum-game](https://github.com/Abhay2110s/leetcode_problems/tree/master/1927-sum-game) |
 ## Zero-Sum Game
 |  |
 | ------- |
@@ -446,6 +449,7 @@
 | [0678-valid-parenthesis-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/0678-valid-parenthesis-string) |
 | [0881-boats-to-save-people](https://github.com/Abhay2110s/leetcode_problems/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Abhay2110s/leetcode_problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1927-sum-game](https://github.com/Abhay2110s/leetcode_problems/tree/master/1927-sum-game) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Abhay2110s/leetcode_problems/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Abhay2110s/leetcode_problems/tree/master/2567-minimum-score-by-changing-two-elements) |

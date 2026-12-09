@@ -45,6 +45,7 @@
 | [0324-wiggle-sort-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0324-wiggle-sort-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhay2110s/leetcode_problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0506-relative-ranks](https://github.com/Abhay2110s/leetcode_problems/tree/master/0506-relative-ranks) |
 | [0523-continuous-subarray-sum](https://github.com/Abhay2110s/leetcode_problems/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Abhay2110s/leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
@@ -427,6 +428,7 @@
 | [0268-missing-number](https://github.com/Abhay2110s/leetcode_problems/tree/master/0268-missing-number) |
 | [0324-wiggle-sort-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0324-wiggle-sort-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0506-relative-ranks](https://github.com/Abhay2110s/leetcode_problems/tree/master/0506-relative-ranks) |
 | [0791-custom-sort-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/0791-custom-sort-string) |
 | [0881-boats-to-save-people](https://github.com/Abhay2110s/leetcode_problems/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/Abhay2110s/leetcode_problems/tree/master/0905-sort-array-by-parity) |
@@ -765,6 +767,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0506-relative-ranks](https://github.com/Abhay2110s/leetcode_problems/tree/master/0506-relative-ranks) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Abhay2110s/leetcode_problems/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Abhay2110s/leetcode_problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |

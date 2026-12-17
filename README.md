@@ -43,6 +43,7 @@
 | [0283-move-zeroes](https://github.com/Abhay2110s/leetcode_problems/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/Abhay2110s/leetcode_problems/tree/master/0303-range-sum-query-immutable) |
 | [0324-wiggle-sort-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0324-wiggle-sort-ii) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhay2110s/leetcode_problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0506-relative-ranks](https://github.com/Abhay2110s/leetcode_problems/tree/master/0506-relative-ranks) |
@@ -134,6 +135,7 @@
 | [0409-longest-palindrome](https://github.com/Abhay2110s/leetcode_problems/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/Abhay2110s/leetcode_problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0523-continuous-subarray-sum](https://github.com/Abhay2110s/leetcode_problems/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Abhay2110s/leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
@@ -436,6 +438,7 @@
 | [0229-majority-element-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Abhay2110s/leetcode_problems/tree/master/0268-missing-number) |
 | [0324-wiggle-sort-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0324-wiggle-sort-ii) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0506-relative-ranks](https://github.com/Abhay2110s/leetcode_problems/tree/master/0506-relative-ranks) |
 | [0791-custom-sort-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/0791-custom-sort-string) |

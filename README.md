@@ -75,6 +75,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Abhay2110s/leetcode_problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1406-stone-game-iii](https://github.com/Abhay2110s/leetcode_problems/tree/master/1406-stone-game-iii) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Abhay2110s/leetcode_problems/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
+| [1441-build-an-array-with-stack-operations](https://github.com/Abhay2110s/leetcode_problems/tree/master/1441-build-an-array-with-stack-operations) |
 | [1480-running-sum-of-1d-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/1480-running-sum-of-1d-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Abhay2110s/leetcode_problems/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Abhay2110s/leetcode_problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -617,6 +618,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/Abhay2110s/leetcode_problems/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Abhay2110s/leetcode_problems/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Abhay2110s/leetcode_problems/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1441-build-an-array-with-stack-operations](https://github.com/Abhay2110s/leetcode_problems/tree/master/1441-build-an-array-with-stack-operations) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Abhay2110s/leetcode_problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Abhay2110s/leetcode_problems/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abhay2110s/leetcode_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -625,6 +627,7 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/Abhay2110s/leetcode_problems/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0059-spiral-matrix-ii) |
+| [1441-build-an-array-with-stack-operations](https://github.com/Abhay2110s/leetcode_problems/tree/master/1441-build-an-array-with-stack-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Abhay2110s/leetcode_problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/2295-replace-elements-in-an-array) |

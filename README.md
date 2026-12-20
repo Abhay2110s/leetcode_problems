@@ -89,6 +89,7 @@
 | [1991-find-the-middle-index-in-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/1991-find-the-middle-index-in-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Abhay2110s/leetcode_problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Abhay2110s/leetcode_problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/Abhay2110s/leetcode_problems/tree/master/2256-minimum-average-difference) |
@@ -620,6 +621,7 @@
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Abhay2110s/leetcode_problems/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Abhay2110s/leetcode_problems/tree/master/1441-build-an-array-with-stack-operations) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Abhay2110s/leetcode_problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/Abhay2110s/leetcode_problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Abhay2110s/leetcode_problems/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abhay2110s/leetcode_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
@@ -761,6 +763,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Abhay2110s/leetcode_problems/tree/master/0042-trapping-rain-water) |
 | [0402-remove-k-digits](https://github.com/Abhay2110s/leetcode_problems/tree/master/0402-remove-k-digits) |
+| [2104-sum-of-subarray-ranges](https://github.com/Abhay2110s/leetcode_problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Union-Find
 |  |
 | ------- |

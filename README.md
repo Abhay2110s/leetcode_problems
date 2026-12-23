@@ -212,6 +212,7 @@
 | [0189-rotate-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Abhay2110s/leetcode_problems/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Abhay2110s/leetcode_problems/tree/master/0268-missing-number) |
+| [0279-perfect-squares](https://github.com/Abhay2110s/leetcode_problems/tree/master/0279-perfect-squares) |
 | [0382-linked-list-random-node](https://github.com/Abhay2110s/leetcode_problems/tree/master/0382-linked-list-random-node) |
 | [0441-arranging-coins](https://github.com/Abhay2110s/leetcode_problems/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhay2110s/leetcode_problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -284,6 +285,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Abhay2110s/leetcode_problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Abhay2110s/leetcode_problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/Abhay2110s/leetcode_problems/tree/master/0152-maximum-product-subarray) |
+| [0279-perfect-squares](https://github.com/Abhay2110s/leetcode_problems/tree/master/0279-perfect-squares) |
 | [0392-is-subsequence](https://github.com/Abhay2110s/leetcode_problems/tree/master/0392-is-subsequence) |
 | [0516-longest-palindromic-subsequence](https://github.com/Abhay2110s/leetcode_problems/tree/master/0516-longest-palindromic-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/0678-valid-parenthesis-string) |
@@ -549,6 +551,7 @@
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Abhay2110s/leetcode_problems/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/Abhay2110s/leetcode_problems/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Abhay2110s/leetcode_problems/tree/master/0226-invert-binary-tree) |
+| [0279-perfect-squares](https://github.com/Abhay2110s/leetcode_problems/tree/master/0279-perfect-squares) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Abhay2110s/leetcode_problems/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Abhay2110s/leetcode_problems/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/Abhay2110s/leetcode_problems/tree/master/0617-merge-two-binary-trees) |
@@ -845,4 +848,12 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Abhay2110s/leetcode_problems/tree/master/1352-product-of-the-last-k-numbers) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Abhay2110s/leetcode_problems/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Abhay2110s/leetcode_problems/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->

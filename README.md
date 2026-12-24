@@ -213,6 +213,7 @@
 | [0204-count-primes](https://github.com/Abhay2110s/leetcode_problems/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Abhay2110s/leetcode_problems/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/Abhay2110s/leetcode_problems/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/Abhay2110s/leetcode_problems/tree/master/0319-bulb-switcher) |
 | [0382-linked-list-random-node](https://github.com/Abhay2110s/leetcode_problems/tree/master/0382-linked-list-random-node) |
 | [0441-arranging-coins](https://github.com/Abhay2110s/leetcode_problems/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhay2110s/leetcode_problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -856,4 +857,8 @@
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/Abhay2110s/leetcode_problems/tree/master/0279-perfect-squares) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Abhay2110s/leetcode_problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

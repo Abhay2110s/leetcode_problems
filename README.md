@@ -220,6 +220,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/Abhay2110s/leetcode_problems/tree/master/0523-continuous-subarray-sum) |
 | [0633-sum-of-square-numbers](https://github.com/Abhay2110s/leetcode_problems/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Abhay2110s/leetcode_problems/tree/master/0836-rectangle-overlap) |
 | [0908-smallest-range-i](https://github.com/Abhay2110s/leetcode_problems/tree/master/0908-smallest-range-i) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Abhay2110s/leetcode_problems/tree/master/1352-product-of-the-last-k-numbers) |
@@ -532,6 +533,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/Abhay2110s/leetcode_problems/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/Abhay2110s/leetcode_problems/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Abhay2110s/leetcode_problems/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0672-bulb-switcher-ii) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Abhay2110s/leetcode_problems/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/Abhay2110s/leetcode_problems/tree/master/0872-leaf-similar-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Abhay2110s/leetcode_problems/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -557,6 +559,7 @@
 | [0404-sum-of-left-leaves](https://github.com/Abhay2110s/leetcode_problems/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/Abhay2110s/leetcode_problems/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Abhay2110s/leetcode_problems/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0672-bulb-switcher-ii) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Abhay2110s/leetcode_problems/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Abhay2110s/leetcode_problems/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Abhay2110s/leetcode_problems/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -587,6 +590,7 @@
 | [0137-single-number-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Abhay2110s/leetcode_problems/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/Abhay2110s/leetcode_problems/tree/master/0672-bulb-switcher-ii) |
 | [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/Abhay2110s/leetcode_problems/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Abhay2110s/leetcode_problems/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Counting

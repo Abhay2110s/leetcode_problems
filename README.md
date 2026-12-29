@@ -159,6 +159,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Abhay2110s/leetcode_problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/2295-replace-elements-in-an-array) |
+| [2325-decode-the-message](https://github.com/Abhay2110s/leetcode_problems/tree/master/2325-decode-the-message) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Abhay2110s/leetcode_problems/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Abhay2110s/leetcode_problems/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2716-minimize-string-length](https://github.com/Abhay2110s/leetcode_problems/tree/master/2716-minimize-string-length) |
@@ -370,6 +371,7 @@
 | [2185-counting-words-with-a-given-prefix](https://github.com/Abhay2110s/leetcode_problems/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2325-decode-the-message](https://github.com/Abhay2110s/leetcode_problems/tree/master/2325-decode-the-message) |
 | [2390-removing-stars-from-a-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/Abhay2110s/leetcode_problems/tree/master/2409-count-days-spent-together) |
 | [2716-minimize-string-length](https://github.com/Abhay2110s/leetcode_problems/tree/master/2716-minimize-string-length) |

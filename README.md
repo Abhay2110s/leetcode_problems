@@ -382,6 +382,7 @@
 | [2053-kth-distinct-string-in-an-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Abhay2110s/leetcode_problems/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Abhay2110s/leetcode_problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2138-divide-a-string-into-groups-of-size-k](https://github.com/Abhay2110s/leetcode_problems/tree/master/2138-divide-a-string-into-groups-of-size-k) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Abhay2110s/leetcode_problems/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/2255-count-prefixes-of-a-given-string) |
@@ -683,6 +684,7 @@
 | [1441-build-an-array-with-stack-operations](https://github.com/Abhay2110s/leetcode_problems/tree/master/1441-build-an-array-with-stack-operations) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Abhay2110s/leetcode_problems/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Abhay2110s/leetcode_problems/tree/master/2073-time-needed-to-buy-tickets) |
+| [2138-divide-a-string-into-groups-of-size-k](https://github.com/Abhay2110s/leetcode_problems/tree/master/2138-divide-a-string-into-groups-of-size-k) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Abhay2110s/leetcode_problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhay2110s/leetcode_problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Abhay2110s/leetcode_problems/tree/master/2295-replace-elements-in-an-array) |
